@@ -20,7 +20,7 @@ An Android application designed to serve as a directory of professionals special
 ## Team Members
 
 - **Hazem Ben Brahim**
-- **Mohamed Nacer Gnichi**
+- **Mohamed Naceur Gnichi**
 - **Issef Ferjani**
 
 ---
