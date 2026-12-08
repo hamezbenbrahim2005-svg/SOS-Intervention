@@ -68,7 +68,7 @@ public class DetailActivity extends AppCompatActivity {
         tvTelephone.setText("Téléphone : " + telephone);
         tvEmail.setText("Email : " + email);
 
-        // Affiche la disponibilite en vert ou en rouge.
+        // Twari la disponabilite en vert ou en rouge
         if (disponible) {
             tvDispo.setText("Disponible");
             tvDispo.setTextColor(Color.parseColor("#2E7D32"));
@@ -77,14 +77,14 @@ public class DetailActivity extends AppCompatActivity {
             tvDispo.setTextColor(Color.RED);
         }
 
-        // Ouvre l'application telephone avec le numero deja renseigne.
+        // t7il l'application phone bi numero deja inserer
         final String finalTelephone = telephone;
         btnAppeler.setOnClickListener(v -> {
             Intent appel = new Intent(Intent.ACTION_DIAL, Uri.parse("tel:" + finalTelephone));
             lancerIntent(appel, "Impossible de passer un appel : aucune application disponible");
         });
 
-        // Ouvre une application de cartographie a la position de l'expert.
+        // T7il google maps par exemple avec la position mtaa expert
         final double finalLatitude = latitude;
         final double finalLongitude = longitude;
         final String finalNom = nom;

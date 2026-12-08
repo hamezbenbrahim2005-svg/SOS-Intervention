@@ -12,7 +12,7 @@ import androidx.core.view.WindowInsetsCompat;
 import java.util.ArrayList;
 
 // Ecran principal : liste des experts.
-public class MainActivity extends AppCompatActivity {
+public class sMainActivity extends AppCompatActivity {
 
     private ArrayList<Expert> tousLesExperts;
     private ExpertAdapter adapter;
